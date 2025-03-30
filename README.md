@@ -14,9 +14,9 @@ In the proposed method, a dataset reflecting spatial operations such as translat
 
 ## Download Datasets
 
-Download the **Spatial-COCO dataset** [here](https://drive.google.com/file/d/17EeQBfeJoz1BZ95q9BRRe4GUBAnlgB0a/view?usp=drive_link)
+Download the **Spatial-COCO dataset** [here](https://drive.google.com/file/d/1BF6TvoBVpszBzi2XTDbnHXlbKaB03_Bl/view?usp=sharing)
 
-https://drive.google.com/file/d/17EeQBfeJoz1BZ95q9BRRe4GUBAnlgB0a/view?usp=drive_link
+https://drive.google.com/file/d/1BF6TvoBVpszBzi2XTDbnHXlbKaB03_Bl/view?usp=sharing
 
 
 ## Dataset Overview
@@ -39,9 +39,9 @@ Using this dataset, we enhanced the learning of instructions regarding object po
 ### Data Structure
 
 ```
-Spatial-COCO (2.91 GB)
+Spatial-COCO (2.92 GB)
 │
-├── Spatial-COCO_test (0.29 GB)
+├── test (0.29 GB)
 │   ├── 9000014
 │   │   ├── 000000098950_0.jpg
 │   │   ├── 000000098950_1.jpg
@@ -52,7 +52,7 @@ Spatial-COCO (2.91 GB)
 │   │   └── prompt.json
 │   └── seeds.json
 │
-└── Spatial-COCO_train (2.62 GB)
+└── train (2.63 GB)
     ├── 9000000
     │   ├── 000000000544_0.jpg
     │   ├── 000000000544_1.jpg
@@ -113,3 +113,12 @@ Spatial-COCO (2.91 GB)
 
 ## License
 CC-BY-4.0 license
+
+
+## Caution
+- Spatial-COCO dataset differs from clip-filtered-dataset in the creation procedure. clip-filtered-dataset generates edit instructions and post-edit captions from the pre-edit captions, and uses the Stable Diffusion The clip-filtered-dataset generates edit instructions and post-edit captions from the pre-edit captions, and uses the Stable Diffusion model to generate images (pre-edit and post-edit images) corresponding to the pre-edit and post-edit captions, respectively.
+
+- The InstructPix2Pix model follows a step-by-step procedure to create the post-edit image from the image and editing instructions provided in the COCO dataset, while the captions included in the Spatial-COCO dataset are created by the procedure of generating captions for the pre-edit and post-edit images respectively. The captions included in the Spatial-COCO dataset are created in the following steps.
+
+- In the Spatial-COCO dataset, although we have tried to create captions of different lengths for the pre- and post-edited images, we have not found any differences in the captions that correspond to editing instructions at this time.
+

@@ -14,9 +14,9 @@
 
 ## データセットのダウンロード
 
-**Spatial-COCOデータセット** のダウンロードは [こちら](https://drive.google.com/file/d/17EeQBfeJoz1BZ95q9BRRe4GUBAnlgB0a/view?usp=drive_link)
+**Spatial-COCOデータセット** のダウンロードは [こちら](https://drive.google.com/file/d/1BF6TvoBVpszBzi2XTDbnHXlbKaB03_Bl/view?usp=sharing)
 
-https://drive.google.com/file/d/17EeQBfeJoz1BZ95q9BRRe4GUBAnlgB0a/view?usp=drive_link
+https://drive.google.com/file/d/1BF6TvoBVpszBzi2XTDbnHXlbKaB03_Bl/view?usp=sharing
 
 
 ## データセットの概要
@@ -39,9 +39,9 @@ Spatial-COCOデータセットは，空間操作を伴う画像編集モデル�
 ### データ構成
 
 ```
-Spatial-COCO (2.91 GB)
+Spatial-COCO (2.92 GB)
 │
-├── Spatial-COCO_test (0.29 GB)
+├── test (0.29 GB)
 │   ├── 9000014
 │   │   ├── 000000098950_0.jpg
 │   │   ├── 000000098950_1.jpg
@@ -52,7 +52,7 @@ Spatial-COCO (2.91 GB)
 │   │   └── prompt.json
 │   └── seeds.json
 │
-└── Spatial-COCO_train (2.62 GB)
+└── train (2.63 GB)
     ├── 9000000
     │   ├── 000000000544_0.jpg
     │   ├── 000000000544_1.jpg
@@ -113,3 +113,11 @@ Spatial-COCO (2.91 GB)
 
 ## License
 CC-BY-4.0 license
+
+
+## 注意事項
+- Spatial-COCOデータセットは，clip-filtered-datasetと作成手順が異なります．clip-filtered-datasetでは，編集前キャプションから編集指示と編集後キャプションを生成し，Stable Diffusionモデルを用いて，編集前キャプション，編集後キャプションそれぞれに対応する画像（編集前画像，編集後画像）を生成しています．
+
+- InstructPix2Pixモデルでは，COCOデータセットで提供される画像と編集指示から編集後画像を段階的に作成する手順を踏んでいますが，Spatial-COCOデータセットに含まれるキャプションは，編集前画像，編集後画像のそれぞれのキャプションを生成するという手順で作成しています．
+
+- Spatial-COCOデータセットでは，編集前後の画像に対してキャプションに違いが生じるようにキャプションの長さなど工夫したものの，編集指示に相当するようなキャプションの違いは現状では見られていません．
