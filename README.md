@@ -122,3 +122,10 @@ CC-BY-4.0 license
 
 - In the Spatial-COCO dataset, although we have tried to create captions of different lengths for the pre- and post-edited images, we have not found any differences in the captions that correspond to editing instructions at this time.
 
+
+## Literature
+[1] Image editing model faithful to spatial editing instructions. DEIM2025. 2025
+[https://pub-files.atlas.jp/fs/public/deim2025/ver_19/abstract/ja/9H-04.pdf](url)
+
+[2] Image editing model faithful to spatial editing instructions.
+Data-Driven Studies. 2026. Vol.4（accepted for publication）
