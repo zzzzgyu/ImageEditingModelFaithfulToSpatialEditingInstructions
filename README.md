@@ -121,11 +121,3 @@ CC-BY-4.0 license
 - The InstructPix2Pix model follows a step-by-step procedure to create the post-edit image from the image and editing instructions provided in the COCO dataset, while the captions included in the Spatial-COCO dataset are created by the procedure of generating captions for the pre-edit and post-edit images respectively. The captions included in the Spatial-COCO dataset are created in the following steps.
 
 - In the Spatial-COCO dataset, although we have tried to create captions of different lengths for the pre- and post-edited images, we have not found any differences in the captions that correspond to editing instructions at this time.
-
-
-## Literature
-[1] Image editing model faithful to spatial editing instructions. DEIM2025. 2025
-[https://pub-files.atlas.jp/fs/public/deim2025/ver_19/abstract/ja/9H-04.pdf](url)
-
-[2] Image editing model faithful to spatial editing instructions.
-Data-Driven Studies. 2026. Vol.4（accepted for publication）
